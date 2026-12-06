@@ -2,7 +2,7 @@
 // KONFIGURASI API
 // ========================================
 
-const API_URL = "https://script.google.com/macros/s/AKfycbyhA63YP-ltPP-Gx7_HdNd4IMkdzhz-SJh7doM_0zE2vionM_3vWwyZj-Eu7N5BKRPA/exe";
+const API_URL = "https:/exec";
 
 
 // ========================================
